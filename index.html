@@ -1,0 +1,131 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Faculdade Uninorte</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(135deg, #0f0f23, #1a1a2e, #16213e);
+            color: #e0e0e0;
+            overflow-x: hidden;
+        }
+        header {
+            background: rgba(0, 0, 0, 0.8);
+            padding: 20px;
+            text-align: center;
+            box-shadow: 0 0 20px rgba(0, 255, 255, 0.5);
+            position: relative;
+        }
+        header h1 {
+            font-size: 3em;
+            margin: 0;
+            text-shadow: 0 0 10px #00ffff;
+            animation: glow 2s ease-in-out infinite alternate;
+        }
+        @keyframes glow {
+            from { text-shadow: 0 0 10px #00ffff; }
+            to { text-shadow: 0 0 20px #00ffff, 0 0 30px #00ffff; }
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        .courses {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            margin-top: 40px;
+        }
+        .course-card {
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 15px;
+            padding: 20px;
+            text-align: center;
+            box-shadow: 0 4px 15px rgba(0, 255, 255, 0.3);
+            transition: transform 0.3s, box-shadow 0.3s;
+            backdrop-filter: blur(10px);
+        }
+        .course-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 8px 25px rgba(0, 255, 255, 0.5);
+        }
+        .course-card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 10px;
+            margin-bottom: 15px;
+        }
+        .course-card h3 {
+            font-size: 1.5em;
+            margin: 10px 0;
+            color: #00ffff;
+        }
+        .course-card p {
+            font-size: 1em;
+            line-height: 1.5;
+        }
+        footer {
+            background: rgba(0, 0, 0, 0.8);
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+            box-shadow: 0 0 20px rgba(0, 255, 255, 0.5);
+        }
+        footer p {
+            margin: 0;
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Faculdade Uninorte</h1>
+    </header>
+    <div class="container">
+        <h2 style="text-align: center; font-size: 2em; margin-bottom: 20px; color: #00ffff;">Cursos Disponíveis</h2>
+        <div class="courses">
+            <div class="course-card">
+                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Engenharia">
+                <h3>Engenharia Civil</h3>
+                <p>Forme profissionais capacitados para projetar e construir infraestruturas sustentáveis, com foco em inovação e tecnologia.</p>
+            </div>
+            <div class="course-card">
+                <img src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Medicina">
+                <h3>Medicina</h3>
+                <p>Curso completo para formar médicos éticos e competentes, com ênfase em pesquisa e atendimento humanizado.</p>
+            </div>
+            <div class="course-card">
+                <img src="https://images.unsplash.com/photo-1589829545856-d10d557cf95f?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Direito">
+                <h3>Direito</h3>
+                <p>Prepare-se para a advocacia e justiça, com disciplinas que abrangem ética, legislação e resolução de conflitos.</p>
+            </div>
+            <div class="course-card">
+                <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Computação">
+                <h3>Ciência da Computação</h3>
+                <p>Explore o mundo da tecnologia, desenvolvendo habilidades em programação, IA e desenvolvimento de software.</p>
+            </div>
+            <div class="course-card">
+                <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Administração">
+                <h3>Administração</h3>
+                <p>Aprenda a gerenciar empresas e liderar equipes, com foco em estratégia, finanças e empreendedorismo.</p>
+            </div>
+            <div class="course-card">
+                <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Psicologia">
+                <h3>Psicologia</h3>
+                <p>Estude o comportamento humano e mental, preparando-se para ajudar indivíduos e comunidades.</p>
+            </div>
+        </div>
+    </div>
+    <footer>
+        <p>&copy; 2023 Faculdade Uninorte. Todos os direitos reservados.</p>
+    </footer>
+</body>
+</html>
+```
